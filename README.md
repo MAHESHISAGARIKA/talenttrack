@@ -5,10 +5,7 @@ TalentTrack is a full-stack internship recruitment and applicant tracking platfo
 ---
 
 ## Live Demo
-
 Frontend Live Demo: https://talenttrack-puce.vercel.app 
-Backend API:  https://talenttrack-api-6vwu.onrender.com
-GitHub Repository: https://github.com/MAHESHISAGARIKA/talenttrack
 ---
 
 ## Project Highlights
